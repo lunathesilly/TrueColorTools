@@ -360,6 +360,10 @@
         'DOI: 10.1051/0004-6361/201117018', 'https://www.aanda.org/articles/aa/full_html/2011/08/aa17018-11/aa17018-11.html',
         'https://ui.adsabs.harvard.edu/abs/2011A&A...532A..65L/abstract'
     ],
+    'Kretlow2026': [
+        'A study of occultation-derived diameters and albedos of TNOs in comparison with those from other techniques',
+        'https://digibug.ugr.es/handle/10481/113035'
+    ],
 
     'Li2019': [
         'Spectrophotometric modeling and mapping of Ceres',
@@ -3679,13 +3683,13 @@
         calibration_system: 'Vega',
         is_reflecting_sunlight: true
     },
-    '(82075) 2000 YW134 | MBOSS, FarkasTakacs2020, Sheppard2003': {
+    '(82075) 2000 YW134 | MBOSS, Kretlow2026, Sheppard2003': {
         tags: ['MBOSS', 'Solar System', 'minor body/TNO/resonant TNO'],
         filter_set: 'Generic/Bessell',
         color_indices: {'B-V': [0.922, 0.053], 'V-R': [0.503, 0.052], 'R-I': [0.581, 0.059]},
         calibration_system: 'Vega',
         is_reflecting_sunlight: true,
-        geometric_albedo: ['Generic/Bessell.V', [0.133, +0.173, -0.051]],
+        geometric_albedo: ['Generic/Bessell.V', [0.172, 0.011]], // Table 3.2
         phase_function: ['HG', {H: [4.29, 0.20], G: [0.57, 0.50]}],
     },
     '(82155) 2001 FZ173 | MBOSS, FarkasTakacs2020, Sheppard2003': {
@@ -5424,10 +5428,10 @@
         geometric_albedo: ['Generic/Bessell.V', [0.119, 0.013]],
         phase_function: ['HG1G2', {H: [12.099246, +0.219365, -0.277183], G_1: [0.319440, +0.811867, -1.172177], G_2: [0.315111, +0.743036, 0.551428]}],
     },
-    '(202421) 2005 UQ513 | PinillaAlonso2008, Vilenius2014': {
+    '(202421) 2005 UQ513 | PinillaAlonso2008, Kretlow2026': {
         tags: ['Solar System', 'minor body/TNO/classical TNO', 'minor body/TNO/midsize TNO'],
         spectral_slope: {start: 520, stop: 860, percent_per_100nm: [18.1, 2.0]},
-        geometric_albedo: ['Generic/Bessell.V', [0.202, +0.084, -0.049]],
+        geometric_albedo: ['Generic/Bessell.V', [0.166, 0.021]], // Table 3.2
     },
     '(208996) Achlys | Fornasier2004, Ortiz2019': {
         tags: ['featured', 'Solar System', 'minor body/TNO/resonant TNO/plutino', 'minor body/TNO/midsize TNO'],
@@ -6047,21 +6051,21 @@
         calibration_system: 'Vega',
         is_reflecting_sunlight: true,
     },
-    '(447178) 2005 RO43 | MBOSS, Müller2020': {
+    '(447178) 2005 RO43 | MBOSS, Kretlow2026': {
         tags: ['MBOSS', 'Solar System', 'minor body/centaur'],
         filter_set: 'Generic/Bessell',
         color_indices: {'B-V': [0.770, 0.030], 'V-R': [0.470, 0.030]},
         calibration_system: 'Vega',
         is_reflecting_sunlight: true,
-        geometric_albedo: ['Generic/Bessell.V', [0.056, +0.036, -0.021]],
+        geometric_albedo: ['Generic/Bessell.V', [0.038, 0.018]], // Table 3.2
     },
-    '(447178) 2005 RO43 | Boehnhardt2014, Müller2020': {
+    '(447178) 2005 RO43 | Boehnhardt2014, Kretlow2026': {
         tags: ['Solar System', 'minor body/centaur'],
         filter_set: 'Generic/Bessell',
         color_indices: {'B-V': [0.72, 0.02], 'V-R': [0.50, 0.02], 'R-I': [0.51, 0.03]},
         calibration_system: 'Vega',
         is_reflecting_sunlight: true,
-        geometric_albedo: ['Generic/Bessell.V', [0.056, +0.036, -0.021]],
+        geometric_albedo: ['Generic/Bessell.V', [0.038, 0.018]], // Table 3.2
     },
     '(449097) 2012 UT68 | MBOSS': {
         tags: ['MBOSS', 'Solar System', 'minor body/centaur'],
